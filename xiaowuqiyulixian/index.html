@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小舞奇遇历险记漫画_全集在线阅读_奇幻冒险漫画推荐</title>
+<meta name="description" content="小舞奇遇历险记漫画官方站，提供全集目录、角色解析、番外短篇与创作幕后，收录奇幻冒险漫画推荐与更新资讯。">
+<meta name="keywords" content="小舞奇遇历险记漫画,奇幻冒险漫画,漫画在线阅读,小舞奇遇历险记">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="小舞奇遇历险记漫画_全集在线阅读_奇幻冒险漫画推荐">
+<meta property="og:description" content="小舞奇遇历险记漫画官方站，收录角色解析、番外短篇与更新资讯，奇幻冒险漫画推荐。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#3a4bbf;
+  --primary-dark:#25327f;
+  --accent:#f2a03d;
+  --accent-soft:#fdf0dc;
+  --ink:#1d2333;
+  --ink-soft:#454f68;
+  --line:#dfe3f0;
+  --bg:#f2f4fb;
+  --surface:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 28px rgba(35,47,105,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.3;margin:0}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;color:var(--primary-dark);letter-spacing:.02em}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 34px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.25rem;flex-wrap:wrap}
+.nav a{
+  display:block;padding:.45rem .7rem;border-radius:10px;
+  color:var(--ink-soft);font-size:.93rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);text-decoration:none}
+.nav a:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.42rem .6rem;cursor:pointer;color:var(--primary-dark);
+  font-size:1.1rem;line-height:1;
+}
+.burger:focus-visible{outline:2px solid var(--primary)}
+@media (max-width:900px){
+  .nav{position:absolute;left:0;right:0;top:64px;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 1.15rem 1rem}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.7rem .6rem;font-size:1rem}
+  .burger{display:block}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(29,38,94,.92),rgba(58,75,191,.78) 55%,rgba(242,160,61,.72)),
+    url("https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1600&q=70") center/cover no-repeat;
+}
+.hero-in{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:3.6rem 0 3.4rem}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);font-weight:800;letter-spacing:.01em}
+.hero p{margin:1rem 0 1.6rem;color:#e8ecff;font-size:1.02rem;max-width:46rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.tag{
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:.22rem .7rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.btn-group{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;
+}
+.btn:hover{text-decoration:none;transform:translateY(-2px)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn-primary{background:var(--accent);color:#231a05;box-shadow:0 8px 22px rgba(242,160,61,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/5;object-fit:cover}
+.hero-card figcaption{margin-top:.7rem;font-size:.9rem;color:#eef1ff}
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero-card{max-width:340px}
+}
+
+/* sections */
+section{padding:3.2rem 0}
+@media (max-width:768px){section{padding:2.2rem 0}}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--primary);background:var(--accent-soft);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.35rem,3vw,1.9rem);font-weight:800}
+.sec-head p{color:var(--ink-soft);margin:.7rem 0 0;font-size:.98rem}
+
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.intro-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:1.6rem;align-items:start}
+.intro-text p{margin:0 0 1rem;color:var(--ink-soft)}
+.intro-text p:last-child{margin-bottom:0}
+.fact-list{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.fact-list h3{font-size:1.02rem;margin-bottom:.6rem;color:var(--primary-dark)}
+.fact-list li{display:flex;justify-content:space-between;gap:1rem;padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.93rem}
+.fact-list li:last-child{border-bottom:0}
+.fact-list span:first-child{color:var(--ink-soft)}
+.fact-list span:last-child{font-weight:700;color:var(--ink);text-align:right}
+@media (max-width:860px){.intro-grid{grid-template-columns:1fr}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font-size:.88rem;font-weight:700;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .35rem .3rem .95rem}
+.search-box input{border:0;outline:0;font:inherit;font-size:.9rem;padding:.3rem 0;width:13rem;background:transparent;color:var(--ink)}
+.search-box input:focus-visible{outline:0}
+.search-box:focus-within{border-color:var(--primary);box-shadow:0 0 0 3px rgba(58,75,191,.15)}
+.search-box button{border:0;background:var(--primary);color:#fff;border-radius:999px;padding:.35rem .85rem;cursor:pointer;font-weight:700;font-size:.85rem}
+.search-box button:hover{background:var(--primary-dark)}
+@media (max-width:640px){.search-box{margin-left:0;width:100%}.search-box input{width:100%}}
+
+/* chapter cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.1rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9d1f2}
+.card:focus-within{box-shadow:0 0 0 3px rgba(58,75,191,.22)}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e6eaf7}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,35,51,.78);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.16rem .55rem;border-radius:999px;letter-spacing:.03em;
+}
+.card-body{padding:.95rem 1.05rem 1.05rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.03rem;margin-bottom:.4rem}
+.card-body p{margin:0 0 .8rem;color:var(--ink-soft);font-size:.9rem;line-height:1.65}
+.card-meta{display:flex;align-items:center;gap:.5rem;margin-top:auto;font-size:.82rem;color:var(--ink-soft)}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.85rem;flex-wrap:wrap}
+.mini{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.83rem;font-weight:700;color:var(--ink-soft);
+  cursor:pointer;transition:all .18s ease;
+}
+.mini:hover{border-color:var(--primary);color:var(--primary-dark);background:#f3f5fe}
+.mini:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.mini.liked{background:#ffe8e8;border-color:#f0a0a0;color:#b3252a}
+.mini.saved{background:var(--accent-soft);border-color:#eab070;color:#8a5410}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--ink-soft);
+  background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* cast */
+.cast-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1.1rem}
+.cast{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center;transition:transform .2s ease,box-shadow .2s ease}
+.cast:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.cast img{border-radius:12px;aspect-ratio:1/1;object-fit:cover;margin-bottom:.75rem}
+.cast h3{font-size:1rem}
+.cast .role{color:var(--accent);font-size:.84rem;font-weight:800;letter-spacing:.05em;margin:.2rem 0 .5rem;display:block}
+.cast p{margin:0;font-size:.88rem;color:var(--ink-soft);line-height:1.65}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;margin:0}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--primary),var(--accent))}
+.timeline li{position:relative;padding:0 0 1.35rem}
+.timeline li::before{content:"";position:absolute;left:-1.32rem;top:.55rem;width:11px;height:11px;border-radius:50%;background:#fff;border:2px solid var(--primary)}
+.timeline time{display:inline-block;font-size:.8rem;font-weight:800;color:var(--primary);background:var(--accent-soft);padding:.12rem .6rem;border-radius:999px;margin-bottom:.35rem}
+.timeline h3{font-size:1rem;margin-bottom:.25rem}
+.timeline p{margin:0;color:var(--ink-soft);font-size:.92rem}
+
+/* news */
+.news-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.1rem}
+.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.25rem;transition:border-color .2s ease,box-shadow .2s ease}
+.news:hover{border-color:#c9d1f2;box-shadow:var(--shadow)}
+.news time{font-size:.8rem;color:var(--ink-soft);font-weight:700}
+.news h3{font-size:1.02rem;margin:.4rem 0 .5rem}
+.news p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;margin-bottom:.75rem;overflow:hidden}
+.faq-item h3{margin:0;font-size:1rem}
+.faq-btn{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);
+  padding:1rem 1.15rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-btn:hover{background:#f6f8ff}
+.faq-btn:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-btn .sign{color:var(--primary);font-size:1.15rem;transition:transform .2s ease}
+.faq-btn[aria-expanded="true"] .sign{transform:rotate(45deg)}
+.faq-panel{display:none;padding:0 1.15rem 1.05rem;color:var(--ink-soft);font-size:.93rem}
+.faq-panel.open{display:block}
+
+/* cta band */
+.band{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 60%,#4a5cd0);
+  color:#fff;border-radius:20px;padding:2.2rem 1.6rem;display:grid;gap:1.2rem;
+  grid-template-columns:1.4fr 1fr;align-items:center;box-shadow:var(--shadow);
+}
+.band h2{font-size:clamp(1.25rem,2.8vw,1.75rem)}
+.band p{margin:.6rem 0 0;color:#dfe4ff;font-size:.95rem}
+.band-form{display:flex;gap:.5rem;flex-wrap:wrap}
+.band-form input{
+  flex:1 1 12rem;border:0;border-radius:999px;padding:.72rem 1.05rem;font:inherit;font-size:.92rem;color:var(--ink);
+}
+.band-form input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media (max-width:800px){.band{grid-template-columns:1fr;padding:1.6rem 1.15rem}}
+
+/* footer */
+footer{background:#1b2240;color:#c9d0e8;margin-top:3rem;padding:2.6rem 0 1.4rem}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem}
+footer p{font-size:.9rem;line-height:1.8;margin:0}
+footer li{margin-bottom:.45rem;font-size:.9rem}
+footer a{color:#c9d0e8}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.14);margin-top:1.9rem;padding-top:1rem;font-size:.82rem;color:#9aa4c6;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+@media (max-width:760px){.foot-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.05rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.15rem;line-height:1;
+  box-shadow:0 8px 20px rgba(37,50,127,.35);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1d2333;color:#fff;padding:.7rem 1.15rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:120;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.hl{background:#ffe9a8;border-radius:3px;padding:0 2px}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top">
+      <span class="logo-mark">舞</span>
+      <span>小舞奇遇历险记漫画</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="siteNav">☰</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">作品介绍</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#cast">角色图谱</a></li>
+        <li><a href="#timeline">连载历程</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-in">
+      <div>
+        <div class="tag-row">
+          <span class="tag">奇幻冒险漫画</span>
+          <span class="tag">暑期档新篇</span>
+          <span class="tag">全彩条漫</span>
+          <span class="tag">2026 连载中</span>
+        </div>
+        <h1 id="heroTitle">小舞奇遇历险记漫画：一场穿越萤光森林与星陨海的奇幻冒险</h1>
+        <p>《小舞奇遇历险记漫画》以少女舞者小舞的旅途为主线，串联起萤光森林、纸上集市、星陨海与浮空钟楼四大地域。作品以细腻的分镜、明亮的色彩与温柔的成长叙事，讲述一个关于勇气、承诺与归途的故事。这里汇集了分卷介绍、角色图谱、连载历程与更新资讯，帮助你系统了解这部奇幻冒险漫画。</p>
+        <div class="btn-group">
+          <a class="btn btn-primary" href="#chapters">浏览章节目录</a>
+          <a class="btn btn-ghost" href="#story">了解作品背景</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=600&q=70" alt="月光下的奇幻森林入口，对应小舞奇遇历险记漫画中的萤光森林场景" loading="lazy">
+        <figcaption>灯光初亮的萤光森林，是小舞奇遇历险记漫画旅程的起点。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">作品介绍</span>
+        <h2 id="storyTitle">为什么《小舞奇遇历险记漫画》值得一读</h2>
+        <p>作品把冒险写成一种日常的温柔：迷路、相遇、告别，都在一格格画面里被认真对待。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="intro-text panel" style="padding:1.4rem 1.5rem">
+          <p>《小舞奇遇历险记漫画》的故事从一枚旧铜铃开始。小舞在祖母留下的阁楼里发现了这枚铜铃，铜铃在雨夜自行响起，把她带进了只有孩子能看见的萤光森林。为了把走散的影子送回家，她必须沿着古老的邮路走完四段旅程：在纸上集市换取地图，在星陨海辨认方向，在浮空钟楼校准时间，最后抵达雾中灯塔与影子重逢。</p>
+          <p>这套奇幻冒险漫画在叙事结构上采用了"一段一世界"的单元式安排，每一段旅程都带来一次性格上的松动与成长。画面语言也相当克制，没有堆砌夸张特效，而是用光线的渐变、纸张的纹理与阴影的层次来交代情绪，使全篇在热闹的冒险之外保留了安静的温度。</p>
+          <p>作品中反复出现"记住回来的路"这一母题，它既是冒险的规则，也是成长中的自我约束。小舞在旅途中不断学习与陌生人建立信任，学会在迷路时停下来观察，也学会在告别时好好道别。这些细节让《小舞奇遇历险记漫画》在众多同类作品中留下清晰辨识度，也让它更适合完整的连续阅读。</p>
+          <p>如果你正在寻找可以安心追更的奇幻冒险漫画，这部作品的节奏会让人感到舒适：主线推进稳定，番外轻松明亮，世界观设定也能支撑反复重读。追更同时配合角色图谱与连载历程阅读，能更清楚地看到作者的布局意图。</p>
+        </div>
+        <aside class="fact-list" aria-label="作品基本信息">
+          <h3>作品基本信息</h3>
+          <ul>
+            <li><span>作品名称</span><span>小舞奇遇历险记漫画</span></li>
+            <li><span>题材类型</span><span>奇幻 · 冒险 · 成长</span></li>
+            <li><span>呈现形式</span><span>全彩条漫 / 分镜长卷</span></li>
+            <li><span>故事地域</span><span>萤光森林 · 星陨海</span></li>
+            <li><span>连载状态</span><span>连载中（2026 卷更新）</span></li>
+            <li><span>适读人群</span><span>青少年及家庭读者</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters" aria-labelledby="chaptersTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">章节目录</span>
+        <h2 id="chaptersTitle">小舞奇遇历险记漫画分卷与章节</h2>
+        <p>用标签筛选或搜索关键词，快速定位你感兴趣的旅程。点击心形与星形可标记喜欢和收藏，状态会即时变化。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="森林" aria-pressed="false">萤光森林</button>
+        <button class="chip" data-filter="集市" aria-pressed="false">纸上集市</button>
+        <button class="chip" data-filter="星陨" aria-pressed="false">星陨海</button>
+        <button class="chip" data-filter="钟楼" aria-pressed="false">浮空钟楼</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索章节</label>
+          <input id="searchInput" type="search" placeholder="搜索章节、角色或场景…" autocomplete="off">
+          <button type="button" id="searchBtn">筛选</button>
+        </div>
+      </div>
+
+      <p id="resultInfo" role="status" aria-live="polite" style="font-size:.9rem;color:#454f68;margin:0 0 1rem"></p>
+
+      <div class="cards" id="chapterList">
+        <article class="card" data-tags="森林" data-title="第一卷 铜铃夜响">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=70" alt="夜色中的山间林道，小舞奇遇历险记漫画第一卷萤光森林入口场景" loading="lazy">
+            <span class="card-badge">第 1 卷</span>
+          </div>
+          <div class="card-body">
+            <h3>第一卷：铜铃夜响</h3>
+            <p>雨夜铜铃自鸣，小舞误入萤光森林。她遇见会记录迷路者名字的守林人阿栖，并第一次听见"记住回来的路"这句叮嘱。</p>
+            <div class="card-meta"><span>萤光森林</span><span>·</span><span>共 8 话</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="128" aria-pressed="false">♥ 喜欢 <span class="likenum">128</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini share" type="button">分享链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="集市" data-title="第二卷 纸上集市">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=600&q=70" alt="暖光下的集市摊位与纸张，小舞奇遇历险记漫画第二卷纸上集市场景" loading="lazy">
+            <span class="card-badge">第 2 卷</span>
+          </div>
+          <div class="card-body">
+            <h3>第二卷：纸上集市</h3>
+            <p>小舞用一枚旧钥匙换到半张地图，摊主却说剩下的半张藏在别人的梦里。这一段旅程里，信任比地图更难获得。</p>
+            <div class="card-meta"><span>纸上集市</span><span>·</span><span>共 7 话</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="231" aria-pressed="false">♥ 喜欢 <span class="likenum">231</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini share" type="button">分享链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="星陨" data-title="第三卷 星陨海的船歌">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?w=600&q=70" alt="星空下的海面与小船，小舞奇遇历险记漫画第三卷星陨海场景" loading="lazy">
+            <span class="card-badge">第 3 卷</span>
+          </div>
+          <div class="card-body">
+            <h3>第三卷：星陨海的船歌</h3>
+            <p>海面上浮着坠落星辰的碎片，船夫阿岑用船歌辨认方向。小舞第一次主动承担引路的责任，也第一次尝到迷路的恐惧。</p>
+            <div class="card-meta"><span>星陨海</span><span>·</span><span>共 9 话</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="312" aria-pressed="false">♥ 喜欢 <span class="likenum">312</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini share" type="button">分享链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="钟楼" data-title="第四卷 浮空钟楼">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1518098268026-4e89f1a2cd8e?w=600&q=70" alt="云雾中的高塔钟楼，小舞奇遇历险记漫画第四卷浮空钟楼场景" loading="lazy">
+            <span class="card-badge">第 4 卷</span>
+          </div>
+          <div class="card-body">
+            <h3>第四卷：浮空钟楼</h3>
+            <p>钟楼的指针停在雨停的那一刻。小舞需要校准时间才能打开通往雾中灯塔的通道，而钥匙藏在她最不愿回忆的那段记忆里。</p>
+            <div class="card-meta"><span>浮空钟楼</span><span>·</span><span>共 8 话</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="276" aria-pressed="false">♥ 喜欢 <span class="likenum">276</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini share" type="button">分享链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="森林 钟楼" data-title="番外 小舞的雨天手记">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?w=600&q=70" alt="雨后的森林小径与阳光，小舞奇遇历险记漫画番外雨天手记场景" loading="lazy">
+            <span class="card-badge">番外</span>
+          </div>
+          <div class="card-body">
+            <h3>番外：小舞的雨天手记</h3>
+            <p>主线之外的四则短篇，记录小舞在雨天里整理铜铃、给影子写信、和守林人学看云的日子，节奏轻快，适合在碎片时间阅读。</p>
+            <div class="card-meta"><span>番外短篇</span><span>·</span><span>共 4 话</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="97" aria-pressed="false">♥ 喜欢 <span class="likenum">97</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini share" type="button">分享链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="星陨 集市" data-title="特别篇 邮路图鉴">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?w=600&q=70" alt="摊开的地图与笔记，小舞奇遇历险记漫画特别篇邮路图鉴场景" loading="lazy">
+            <span class="card-badge">特别篇</span>
+          </div>
+          <div class="card-body">
+            <h3>特别篇：邮路图鉴</h3>
+            <p>把四段旅程中的邮路、渡口、灯塔与钟楼整理成一册手绘图鉴，附作者注释，帮助读者理清小舞奇遇历险记漫画的空间关系。</p>
+            <div class="card-meta"><span>设定资料</span><span>·</span><span>共 3 话</span></div>
+            <div class="card-actions">
+              <button class="mini like" type="button" data-count="154" aria-pressed="false">♥ 喜欢 <span class="likenum">154</span></button>
+              <button class="mini save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="mini share" type="button">分享链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cast" aria-labelledby="castTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">角色图谱</span>
+        <h2 id="castTitle">小舞奇遇历险记漫画中的主要角色</h2>
+        <p>角色之间的关系是这部奇幻冒险漫画的骨架：每个人都在替别人记住一段路。</p>
+      </div>
+      <div class="cast-grid">
+        <article class="cast">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=500&q=70" alt="小舞奇遇历险记漫画主角小舞的人物形象参考" loading="lazy">
+          <h3>小舞</h3>
+          <span class="role">引路人</span>
+          <p>最初只是想把铜铃还回去，后来成了整条邮路的引路人。她怕黑却总走在最前面，是全集里成长最明显的角色。</p>
+        </article>
+        <article class="cast">
+          <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?w=500&q=70" alt="守林人阿栖的森林环境形象参考" loading="lazy">
+          <h3>阿栖</h3>
+          <span class="role">守林人</span>
+          <p>萤光森林的守林人，手上有本记名字的旧册子。他话少，却总在关键处替旅人留下一盏灯。</p>
+        </article>
+        <article class="cast">
+          <img src="https://images.unsplash.com/photo-1465101162946-4377e57745c3?w=500&q=70" alt="船夫阿岑的海上形象参考" loading="lazy">
+          <h3>阿岑</h3>
+          <span class="role">渡船人</span>
+          <p>星陨海的船夫，靠船歌辨方向。他参加过很多次出发，却从不劝人回头，只提醒回程的潮汐时间。</p>
+        </article>
+        <article class="cast">
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=500&q=70" alt="纸上集市摊主灯姨的人物形象参考" loading="lazy">
+          <h3>灯姨</h3>
+          <span class="role">集市摊主</span>
+          <p>专收旧故事的摊主，交易时从不看货，只看人。她说：东西能换，但记住一件事不能。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline" aria-labelledby="timelineTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">连载历程</span>
+        <h2 id="timelineTitle">从初次连载到 2026 新卷</h2>
+        <p>记录《小舞奇遇历险记漫画》的重要节点，方便追更读者对照阅读顺序。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2024-06">2024 年 6 月</time>
+          <h3>试读篇上线</h3>
+          <p>以"铜铃夜响"的短篇试读形式登场，确立萤光森林的核心视觉基调。</p>
+        </li>
+        <li>
+          <time datetime="2024-11">2024 年 11 月</time>
+          <h3>第一卷正式连载</h3>
+          <p>主线开始稳定更新，守林人阿栖登场，作品的"回程"母题正式出现。</p>
+        </li>
+        <li>
+          <time datetime="2025-05">2025 年 5 月</time>
+          <h3>纸上集市篇完结</h3>
+          <p>信息量最密集的一卷，读者开始自发整理地图与邮路设定。</p>
+        </li>
+        <li>
+          <time datetime="2025-12">2025 年 12 月</time>
+          <h3>星陨海篇与特别篇发布</h3>
+          <p>船夫阿岑的故事线补全世界观，船歌成为人气最高的关键道具之一。</p>
+        </li>
+        <li>
+          <time datetime="2026-03">2026 年 3 月</time>
+          <h3>第四卷浮空钟楼开启</h3>
+          <p>主线进入后半程，时间与记忆的设定正式交汇，节奏明显加快。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>2026 卷更新中</h3>
+          <p>新增番外四则与邮路图鉴，官方宣布将补充作者分镜注释。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">更新资讯</span>
+        <h2 id="newsTitle">近期资讯与读者讨论</h2>
+        <p>关于《小舞奇遇历险记漫画》的更新动态、设定解析与阅读小贴士。</p>
+      </div>
+      <div class="news-list">
+        <article class="news">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>第四卷进入尾声，钟楼篇迎来关键转折</h3>
+          <p>随着指针重新走动，小舞面对的那段记忆终于被摊开。作者在这一话采用了整页留白处理，情绪张力十足。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <h3>邮路图鉴上线，世界观首次完整呈现</h3>
+          <p>手绘图鉴补全了四段旅程的空间关系，也解释了小舞为什么必须按顺序走完萤光森林、纸上集市、星陨海与浮空钟楼。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-07">2026 年 11 月 7 日</time>
+          <h3>读者票选：最难忘的一句台词</h3>
+          <p>"记住回来的路"以明显优势领先。许多读者提到，这句话让一部奇幻冒险漫画拥有了现实的分量。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-26">2026 年 10 月 26 日</time>
+          <h3>番外四则上线，雨天手记补齐日常</h3>
+          <p>四则短篇分别从铜铃、影子、云与信四个角度切入，主线之外的生活感让角色更立体，也适合新读者入门。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>阅读顺序建议：先主线还是先番外</h3>
+          <p>建议新读者先读第一至第二卷建立空间感，再插入番外，最后进入星陨海篇，这样情绪递进最为自然。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-09-30">2026 年 9 月 30 日</time>
+          <h3>分镜注释企划公开，创作幕后将开放</h3>
+          <p>企划将公开部分页面的分镜草稿与色彩笔记，帮助读者理解光影与情绪的对应关系。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="subscribeTitle">
+    <div class="wrap">
+      <div class="band">
+        <div>
+          <h2 id="subscribeTitle">订阅更新提醒，第一时间读到新话</h2>
+          <p>留下常用邮箱，新章节上线时我们会发送一封简短的提醒邮件，包含章节名与一句话导读。我们不会转发你的信息。</p>
+        </div>
+        <form class="band-form" id="subForm" novalidate>
+          <label class="skip" for="emailInput">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="你的邮箱地址" required>
+          <button class="btn btn-primary" type="submit">订阅提醒</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">常见问题</span>
+        <h2 id="faqTitle">关于小舞奇遇历险记漫画的疑问解答</h2>
+        <p>点击标题即可展开答案，再次点击收起。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">这部漫画适合什么年龄的读者？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel">整体为青少年与家庭读者向，画面明亮，节奏温和。主线涉及告别与失去，但没有过激表现，家长可放心选择。若为低龄读者，建议从番外短篇开始。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">应该按什么顺序阅读？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel">推荐顺序为：第一卷铜铃夜响 → 第二卷纸上集市 → 番外雨天手记 → 第三卷星陨海的船歌 → 特别篇邮路图鉴 → 第四卷浮空钟楼。这样既保持主线连贯，也能让设定自然展开。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">多久更新一次？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel">主线通常每周更新一话，遇重要节点会调整为双更；番外与特别篇不定期上线。页面中的"更新资讯"栏目会同步记录节奏变化。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">"记住回来的路"到底指什么？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel">它既是对旅人的提醒，也是角色们彼此之间的承诺。在故事里，它指向的是方向；在主题层面，它指的是成长过程中不要忘记自己从哪里出发。</div>
+        </div>
+        <div class="faq-item">
+          <h3><button class="faq-btn" type="button" aria-expanded="false">收藏和喜欢会保存吗？<span class="sign" aria-hidden="true">＋</span></button></h3>
+          <div class="faq-panel">页面内的喜欢与收藏状态仅作用于当前浏览会话，刷新后回到初始状态。上方的喜欢数会即时变化，方便你标记自己偏爱的篇章。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>小舞奇遇历险记漫画</h3>
+        <p>本站围绕《小舞奇遇历险记漫画》整理分卷介绍、角色图谱、连载历程与更新资讯，提供奇幻冒险漫画的阅读导航与设定解析。内容持续更新，欢迎追更读者对照阅读。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">作品介绍</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#cast">角色图谱</a></li>
+          <li><a href="#timeline">连载历程</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关标签</h3>
+        <ul>
+          <li>奇幻冒险漫画</li>
+          <li>全彩条漫推荐</li>
+          <li>萤光森林设定</li>
+          <li>星陨海船歌解析</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 小舞奇遇历险记漫画 内容整理站</span>
+      <span>信息更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "小舞奇遇历险记漫画",
+      "url": "https://example.com/xiaowu-qiyu-lixianji-manhua",
+      "description": "小舞奇遇历险记漫画官方站，提供全集目录、角色解析、番外短篇与创作幕后。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "小舞奇遇历险记漫画",
+      "genre": "奇幻冒险漫画",
+      "inLanguage": "zh-CN",
+      "description": "以少女小舞的旅途为主线的奇幻冒险漫画，串联萤光森林、纸上集市、星陨海与浮空钟楼四段旅程。",
+      "datePublished": "2024-06-01",
+      "dateModified": "2026-11-28",
+      "author": {"@type": "Organization", "name": "小舞奇遇历险记漫画创作组"}
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('siteNav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#chapterList .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultInfo = document.getElementById('resultInfo');
+  var emptyBox = document.createElement('div');
+  emptyBox.className = 'empty';
+  emptyBox.textContent = '没有找到匹配的章节，试试其他关键词，例如"星陨""钟楼"或"邮路"。';
+  emptyBox.hidden = true;
+  document.getElementById('chapterList').appendChild(emptyBox);
+
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var title = (card.getAttribute('data-title') || '') + ' ' + card.textContent;
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchKw = kw === '' || title.toLowerCase().indexOf(kw) !== -1;
+      var ok = matchFilter && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyBox.hidden = shown !== 0;
+    var label = activeFilter === 'all' ? '全部章节' : activeFilter + '相关章节';
+    resultInfo.textContent = '当前显示 ' + shown + ' 个结果（' + label + (kw ? '，关键词：' + searchInput.value.trim() : '') + '）';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+  searchBtn.addEventListener('click', function(){
+    applyFilters();
+    if(searchInput.value.trim()){
+      showToast('已按"' + searchInput.value.trim() + '"筛选章节');
+    } else {
+      showToast('请输入搜索关键词');
+      searchInput.focus();
+    }
+  });
+  searchInput.addEventListener('input', applyFilters);
+  applyFilters();
+
+  /* 喜欢 / 收藏 / 分享 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.mini') : null;
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.likenum');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        showToast('已取消喜欢这一卷');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        showToast('已标记喜欢，喜欢数 +1');
+      }
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      if(saved){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏，随时回来继续读');
+      }
+    }
+
+    if(btn.classList.contains('share')){
+      var card = btn.closest('.card');
+      var name = card ? card.getAttribute('data-title') : '小舞奇遇历险记漫画';
+      var text = '推荐《小舞奇遇历险记漫画》之' + name;
+      if(navigator.share){
+        navigator.share({title:'小舞奇遇历险记漫画', text:text, url:location.href}).catch(function(){});
+      } else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text + ' ' + location.href).then(function(){
+          showToast('分享内容与链接已复制');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        showToast('请复制地址栏链接分享给朋友');
+      }
+    }
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-btn')).forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.parentElement.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      if(panel){
+        panel.classList.toggle('open', !expanded);
+      }
+    });
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var input = document.getElementById('emailInput');
+    var val = (input.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val);
+    if(!ok){
+      showToast('请填写有效的邮箱地址');
+      input.focus();
+      return;
+    }
+    showToast('订阅成功，新话上线时会邮件提醒你');
+    input.value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
